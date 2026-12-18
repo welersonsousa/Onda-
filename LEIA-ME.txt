@@ -1,0 +1,15 @@
+ONDA OFFLINE 1.0 — instalação gratuita
+
+1. Extraia o ZIP no app Arquivos do iPhone. Não envie suas músicas para a hospedagem.
+2. Em https://github.com/new crie um repositório público chamado onda-offline (gratuito).
+3. Dentro do repositório, escolha Add file > Upload files (ou o link uploading an existing file). Selecione os arquivos da pasta extraída, e não o ZIP. Confirme em Commit changes.
+4. Abra Settings > Pages. Source: Deploy from a branch; Branch: main; pasta /(root); Save. Use o endereço HTTPS que o GitHub mostrar quando o site estiver publicado.
+5. Abra esse endereço no Safari com internet. Compartilhar > Adicionar à Tela de Início. Abra pelo ícone instalado, ainda online, até aparecer 'Interface salva para uso offline'.
+6. Toque em Importar músicas e escolha os MP3 da pasta OndaMP3 no app Arquivos. Os arquivos são copiados para o armazenamento local do navegador (IndexedDB), não enviados à internet.
+7. Reproduza uma música. Ative modo avião, feche e reabra pelo ícone e verifique se a interface e a reprodução funcionam. Teste também a tela bloqueada e a passagem para a faixa seguinte.
+
+O app usa Service Worker + Cache Storage para a interface e IndexedDB para músicas e playlists. Não usa fontes, scripts ou imagens externas. O indicador de cache não substitui o teste no iPhone. A reprodução em segundo plano depende do iOS; o armazenamento local pode ser removido pelo sistema ou ao limpar dados do site. Não apague suas únicas cópias de MP3; use backup externo. O endereço deve permanecer o mesmo para acessar a mesma biblioteca. Instale primeiro, importe depois, pois Safari e o app instalado podem ter armazenamentos separados.
+
+A versão 1.0 usa títulos/artistas derivados do nome do arquivo (editáveis), ícone genérico, favoritos, busca, playlists, controle de reprodução, repetição de uma faixa e modo aleatório. Não inclui leitura de capas incorporadas nem equalizador. O app não baixa músicas de plataformas.
+
+Verificação: sintaxe JS e estrutura do pacote verificadas; teste automatizado de navegação bloqueado pelo ambiente, e teste físico no iPhone ainda necessário.
