@@ -1,5 +1,5 @@
-const CACHE='onda-offline-v2.0.4-repair';
-const ASSETS=['./','./index.html','./style.css?v=2.0.4','./app.js?v=2.0.4','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='onda-offline-v2.1-stable';
+const ASSETS=['./','./index.html','./style.css?v=2.1','./app.js?v=2.1','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 const index=()=>absolute('./index.html');
 self.addEventListener('install',event=>event.waitUntil((async()=>{
